@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Blood Strike Fan Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <nav>
+    <a href="home.page.html">HOME</a>
+    <a href="login.page.html">LOG-IN</a>
+  </nav>  
+  
+<body>
+
+<main>
+    <section id="signup">
+        <h2>Create Your Account</h2>
+
+        <form>
+
+            <!-- BASIC INFO -->
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" required>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" required>
+
+
+            <!-- FAVORITE CHARACTER -->
+            <label for="fav-character">Favorite Blood Strike Character:</label>
+            <select id="fav-character" required>
+             <option value="ethan">Ethan</option>
+             <option value="emma">Emma</option>
+             <option value="val">Val</option>
+            <option value="volt">Volt</option>
+           <option value="nacho">Nacho</option>
+            <option value="zero">Zero</option>
+             <option value="nova">Nova</option>
+            </select>
+
+
+            <!-- PLAY STYLE -->
+            <p>Preferred Play Style:</p>
+
+            <label>
+                <input type="radio" name="playstyle" value="aggressive" required>
+                Aggressive
+            </label>
+
+            <label>
+                <input type="radio" name="playstyle" value="tactical">
+                Tactical
+            </label>
+
+            <label>
+                <input type="radio" name="playstyle" value="support">
+                Support
+            </label>
+
+            <label>
+                <input type="radio" name="playstyle" value="sniper">
+                Sniper
+            </label>
+
+
+            <!-- GAME MODES -->
+            <p>Preferred Game Modes:</p>
+
+            <label>
+                <input type="checkbox" name="mode" value="solo">
+                Solo
+            </label>
+
+            <label>
+                <input type="checkbox" name="mode" value="squad">
+                Squad
+            </label>
+
+            <label>
+                <input type="checkbox" name="mode" value="ranked">
+                Ranked
+            </label>
+                <label>
+                    <input type="checkbox" name="mode" value="casual">
+                    Casual
+                </label>
+
+            <!-- BUTTONS -->
+            <br><br>
+
+            <button type="submit">Create Account</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </section>
+</main>
+
+
+</body>
+</html>
